@@ -1,35 +1,39 @@
-![FrameForge AI portfolio banner](docs/portfolio/banner.svg)
+![FrameForge AI — editorial cover](docs/portfolio/cover.svg)
 
 # FrameForge AI
 
-**From long stories to short moments.**
+**Long-form footage. Short-form stories.**
 
-`FFmpeg / AI ranking / captions` · `Product concept`
+## Product overview
+FrameForge AI is a concept for reducing the manual work involved in turning podcasts, interviews and streams into short vertical videos. The target workflow is one authorized source video producing a collection of reviewable clips.
 
-Short-form video editing product concept — project by Chaital Srivastava (Krishna).
+## Intended workflow
+1. Import footage the user owns or is authorized to process.
+2. Transcribe audio with timestamps.
+3. Identify candidate segments using transcript and scene information.
+4. Rank candidates by relevance, coherence and opening strength.
+5. Reframe for vertical viewing, add captions and render previews.
+6. Allow human review before export or optional publishing.
+
+## Proposed system design
+| Component | Responsibility |
+|---|---|
+| Ingestion | Validate source and permissions |
+| Transcription | Produce timestamped text |
+| Ranking | Suggest candidate intervals |
+| Editing | Crop, caption and assemble clips |
+| Rendering | Encode output with FFmpeg |
+| Review | Approve or reject suggested edits |
+
+## Editing requirements
+The design targets 60- and 120-second clips where appropriate, readable captions, consistent audio levels and subject-aware framing. A candidate should retain enough context to stand alone. Automatic publishing would require explicit account authorization and user controls.
+
+## Evaluation
+Measure timestamp accuracy, caption synchronization, crop stability, semantic coherence and rendering failures. Virality cannot be guaranteed by a ranking model.
 
 ## Recovery status
-Original implementation unavailable. This repository begins with recovered project documentation; it is not the original source code.
+This is recovered product documentation, not a functioning editing service. No model integration, rendering pipeline or publishing connection has been verified.
 
-## Technology
-FFmpeg, transcription and AI-assisted ranking
+---
 
-## Scope and next steps
-Authorized video input, candidate segment selection, vertical crop, captions, export and optional publishing. No guaranteed virality or completed integration.
-
-## Verification
-No new production build or end-to-end test has been completed during recovery.
-
-## Visual identity
-
-Deep violet, luminous accents, compact editor panels and a strong vertical video focal point.
-
-![Conceptual workflow](docs/portfolio/workflow.svg)
-
-![Proposed color palette](docs/portfolio/palette.svg)
-
-See [art direction](docs/portfolio/ART-DIRECTION.md) for the visual rationale. These vector illustrations are concept artwork, not screenshots or evidence of implemented features.
-
-## Portfolio notes
-
-This repository is part of Chaital Srivastava's project portfolio. Existing implementation details above are retained; no new application build or functional test was performed as part of this documentation update.
+Project by Chaital Srivastava. Cover is editorial concept artwork, not an application screenshot.

@@ -119,3 +119,7 @@ The original source code, model integration and rendering pipeline have not been
 ---
 
 Project by Chaital Srivastava.
+
+## Reconstructed reference code
+
+[`reference/clip_ranker.py`](reference/clip_ranker.py) is a newly reconstructed, standalone python example illustrating one part of the proposed architecture. It is not recovered original source or a complete application. It has not been independently tested.
